@@ -7,5 +7,5 @@
   "run_commands": ["npm run generate-data", "python3 -m http.server 4173"],
   "github_repo": "jamiegonzalez929/daylight-ribbon",
   "github_url": "https://github.com/jamiegonzalez929/daylight-ribbon",
-  "pages_url": ""
+  "pages_url": "https://jamiegonzalez929.github.io/daylight-ribbon/"
 }

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daylight Ribbon</title>
+    <link rel="stylesheet" href="./src/styles.css">
+  </head>
+  <body>
+    <main class="layout">
+      <section class="hero">
+        <p class="eyebrow">Daylight Ribbon</p>
+        <h1>Compare a year of sunrise and sunset in a few personal anchor cities.</h1>
+        <p class="intro">
+          This small browser app computes daylight duration for each day of 2025 using
+          bundled solar formulas, then turns that into a skyline-style ribbon chart.
+        </p>
+        <label class="picker">
+          <span>City</span>
+          <select id="location-select" aria-label="Choose a city"></select>
+        </label>
+      </section>
+
+      <section class="panel">
+        <h2 id="chart-title"></h2>
+        <div id="stats" class="stats"></div>
+        <div id="chart" class="chart" aria-live="polite"></div>
+      </section>
+
+      <aside class="panel details-panel" id="details"></aside>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

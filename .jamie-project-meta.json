@@ -1,0 +1,11 @@
+{
+  "name": "daylight-ribbon",
+  "summary": "A static daylight visualization that computes sunrise, solar noon, sunset, and total daylight minutes for a curated set of US cities, then renders each year as an interactive ribbon chart that works locally and on GitHub Pages without any third-party APIs.",
+  "category": "data-viz",
+  "tech_stack": ["HTML", "CSS", "JavaScript", "Node.js"],
+  "test_commands": ["npm test"],
+  "run_commands": ["npm run generate-data", "python3 -m http.server 4173"],
+  "github_repo": "jamiegonzalez929/daylight-ribbon",
+  "github_url": "https://github.com/jamiegonzalez929/daylight-ribbon",
+  "pages_url": ""
+}

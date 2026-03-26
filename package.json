@@ -1,0 +1,10 @@
+{
+  "name": "daylight-ribbon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate-data": "node scripts/generate-data.mjs",
+    "test": "node --test"
+  }
+}
